@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Note: The database (github_projects.db), output charts, and the csv dataset are NOT ignored
+# as they may be required for the project submission as per the rubric.
