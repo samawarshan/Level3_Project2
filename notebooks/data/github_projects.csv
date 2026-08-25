@@ -1,0 +1,31 @@
+repository_id,repository_name,owner,description,stars,forks,language,license,created_at
+54346799,public-apis,public-apis,A collective list of free APIs,470168,51844,Python,MIT License,2016-03-20 23:49:42+00:00
+13491895,free-programming-books,EbookFoundation,:books: Freely available programming books,395185,66694,Python,Creative Commons Attribution 4.0 International,2013-10-11 06:50:37+00:00
+83222441,system-design-primer,donnemartin,Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.,365913,58039,Python,Other,2017-02-26 16:15:28+00:00
+21289110,awesome-python,vinta,"The definitive list that answers ""I want to do X in Python, which tool should I use?""",315964,28569,Python,Other,2014-06-27 21:00:06+00:00
+88011908,project-based-learning,practical-tutorials,Curated list of project-based tutorials,280757,36014,Python,MIT License,2017-04-12 05:07:46+00:00
+1024554267,hermes-agent,NousResearch,The agent that grows with you,236184,47658,Python,MIT License,2025-07-22 22:22:28+00:00
+63476337,Python,TheAlgorithms,All Algorithms implemented in Python,224012,50994,Python,MIT License,2016-07-16 09:44:01+00:00
+614765452,AutoGPT,Significant-Gravitas,"AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.",186854,46050,Python,Other,2023-03-16 09:21:07+00:00
+307260205,yt-dlp,yt-dlp,A feature-rich command-line audio/video downloader,186807,16105,Python,The Unlicense,2020-10-26 04:22:55+00:00
+888092115,markitdown,microsoft,Python tool for converting files and office documents to Markdown.,176143,12917,Python,MIT License,2024-11-13 19:56:40+00:00
+58028038,HelloGitHub,521xueweihan,":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",172853,12654,Python,No License,2016-05-04 06:24:11+00:00
+1061953414,skills,anthropics,Public repository for Agent Skills,171474,20378,Python,No License,2025-09-22 15:53:31+00:00
+527591471,stable-diffusion-webui,AUTOMATIC1111,Stable Diffusion web UI,164651,30554,Python,GNU Affero General Public License v3.0,2022-08-22 14:05:26+00:00
+155220641,transformers,huggingface,"🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",164423,34354,Python,Apache License 2.0,2018-10-29 13:56:00+00:00
+599320067,langflow,langflow-ai,Langflow is a powerful tool for building and deploying AI-powered agents and workflows.,153654,9928,Python,MIT License,2023-02-08 22:28:03+00:00
+701547123,open-webui,open-webui,"User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",149845,21861,Python,Other,2023-10-06 22:08:27+00:00
+552661142,langchain,langchain-ai,The agent engineering platform.,144955,24164,Python,MIT License,2022-10-17 02:58:36+00:00
+937253475,claude-code,anthropics,"Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",142941,22878,Python,No License,2025-02-22 17:41:21+00:00
+1039520,youtube-dl,ytdl-org,Command-line program to download videos from YouTube.com and other video sites,141016,10668,Python,The Unlicense,2010-10-31 14:35:07+00:00
+793375104,awesome-llm-apps,Shubhamsaboo,"100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",134004,19721,Python,Apache License 2.0,2024-04-29 05:30:25+00:00
+1042367133,spec-kit,github,💫 Toolkit to help you get started with Spec-Driven Development,131277,11787,Python,MIT License,2025-08-21 22:54:31+00:00
+589831718,ComfyUI,Comfy-Org,"The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.",129873,15309,Python,GNU General Public License v3.0,2023-01-17 03:15:56+00:00
+1106996539,ui-ux-pro-max-skill,nextlevelbuilder,An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.,120748,12959,Python,MIT License,2025-11-30 11:36:31+00:00
+770153867,MoneyPrinterTurbo,harry0703,利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.,116232,17677,Python,MIT License,2024-03-11 02:57:34+00:00
+881458615,browser-use,browser-use,🌐 Make websites accessible for AI agents. Automate tasks online with ease.,110462,12159,Python,MIT License,2024-10-31 16:00:56+00:00
+1200597263,graphify,Graphify-Labs,"Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",110291,10733,Python,Apache License 2.0,2026-04-03 15:49:07+00:00
+537603333,whisper,openai,Robust Speech Recognition via Large-Scale Weak Supervision,107909,13099,Python,MIT License,2022-09-16 20:02:54+00:00
+908531752,DeepSeek-V3,deepseek-ai,No Description,104412,16732,Python,MIT License,2024-12-26 09:52:40+00:00
+65600975,pytorch,pytorch,Tensors and Dynamic neural networks in Python with strong GPU acceleration,102585,28970,Python,Other,2016-08-13 05:26:41+00:00
+160919119,fastapi,fastapi,"FastAPI framework, high performance, easy to learn, fast to code, ready for production",101834,9815,Python,MIT License,2018-12-08 08:21:47+00:00
